@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.1.48
+
+- Track upstream Etherpad 3.3.27 release.
+
+
 ## 3.1.47
 
 - Track upstream Etherpad 3.3.26 release.
